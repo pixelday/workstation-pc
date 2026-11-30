@@ -49,6 +49,8 @@ View on [Amazon.com](https://www.amazon.com/hz/wishlist/ls/2VGFDNAYOAE9Z?viewTyp
 
 ## Build Photos
 
+Note that the photos show the original Corsair Vengeance DDR5 64GB (2x32GB) 5600MHz C40 EXPO memory which has since been upgraded to Kingston 128GB (2x64GB) DDR5 5600MT/s CL36 FURY Beast EXPO.
+
 ![image](https://user-images.githubusercontent.com/8367927/229332731-723fce09-5557-4f29-9068-f0812da622f1.png)
 
 ### Motherboard
