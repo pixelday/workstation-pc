@@ -13,8 +13,6 @@
 
 ## Part List
 
-View on [Amazon.com](https://www.amazon.com/hz/wishlist/ls/2VGFDNAYOAE9Z?viewType=list)
-
 | Image | Manufacturer | Product | Function | QTY | Links |
 |---|---|---|---|---|---|
 | ![image](https://user-images.githubusercontent.com/41975478/228749807-730def05-ac82-4259-978c-2526a7cdc52f.png) | AMD | [Ryzen 9 7950X3D](https://www.amd.com/en/product/12741) | CPU | 1 |  |
